@@ -12,16 +12,10 @@
     "plays": 12000
   },
   {
-    "id": "SsfRmNdJzFY",
-    "title": "Notice Me Senpai (GΛRĀN)",
-    "genre": "GΛRĀN",
-    "plays": 687
-  },
-  {
-    "id": "80zM1oibdvA",
-    "title": "Shiwa Matsu 死は待つ (J-Trap)",
+    "id": "IwCgEYUEBCM",
+    "title": "Yowai mo 弱いも (J-Trap)",
     "genre": "J-Trap",
-    "plays": 11000
+    "plays": 4100
   },
   {
     "id": "1quo3U_bALo",
@@ -30,34 +24,28 @@
     "plays": 1300
   },
   {
-    "id": "idqt6TBisDM",
-    "title": "Apparition Anoyo (GΛRĀN)",
-    "genre": "GΛRĀN",
-    "plays": 140
-  },
-  {
-    "id": "I9878ej-Jos",
-    "title": "Akatsuki 暁 (J-Trap)",
-    "genre": "J-Trap",
-    "plays": 37000
-  },
-  {
-    "id": "IwCgEYUEBCM",
-    "title": "Yowai mo 弱いも (J-Trap)",
-    "genre": "J-Trap",
-    "plays": 4100
-  },
-  {
     "id": "-hWRA74anXw",
     "title": "Reckoning (Djent)",
     "genre": "Djent",
     "plays": 36000
   },
   {
-    "id": "6EcBm-T9Dos",
-    "title": "Shizuka 静か (J-Trap)",
+    "id": "80zM1oibdvA",
+    "title": "Shiwa Matsu 死は待つ (J-Trap)",
     "genre": "J-Trap",
-    "plays": 1400
+    "plays": 11000
+  },
+  {
+    "id": "idqt6TBisDM",
+    "title": "Apparition Anoyo (GΛRĀN)",
+    "genre": "GΛRĀN",
+    "plays": 144
+  },
+  {
+    "id": "I9878ej-Jos",
+    "title": "Akatsuki 暁 (J-Trap)",
+    "genre": "J-Trap",
+    "plays": 37000
   },
   {
     "id": "S7vawlQ4LuQ",
@@ -69,31 +57,19 @@
     "id": "8pYvG_73ROs",
     "title": "Fukufu",
     "genre": "J-Trap",
-    "plays": 543
+    "plays": 546
   },
   {
-    "id": "kO1pRW0_oug",
-    "title": "Matsunaga Yoshiyo 松永圭代 (GΛRĀN)",
-    "genre": "GΛRĀN",
-    "plays": 12000
-  },
-  {
-    "id": "HDyhMsiWqdU",
-    "title": "Muan 無安 (J-Trap)",
+    "id": "6EcBm-T9Dos",
+    "title": "Shizuka 静か (J-Trap)",
     "genre": "J-Trap",
     "plays": 1400
   },
   {
-    "id": "0XzRSIgB9wU",
-    "title": "Rekka no Kokoro 烈火の心 (Japanese Trap)",
-    "genre": "J-Trap",
-    "plays": 3900
-  },
-  {
-    "id": "93WCfBwh73o",
-    "title": "Sugoku すごく (J-Trap)",
-    "genre": "J-Trap",
-    "plays": 30000
+    "id": "SsfRmNdJzFY",
+    "title": "Notice Me Senpai (GΛRĀN)",
+    "genre": "GΛRĀN",
+    "plays": 687
   },
   {
     "id": "0R-UWvQ975w",
@@ -102,52 +78,40 @@
     "plays": 4000
   },
   {
-    "id": "GCv-Vx_S0hk",
-    "title": "Odaiko 大太鼓 (J-Trap)",
+    "id": "HDyhMsiWqdU",
+    "title": "Muan 無安 (J-Trap)",
     "genre": "J-Trap",
-    "plays": 1200
-  },
-  {
-    "id": "DbngCgVBQzU",
-    "title": "Buki ぶき(J-Trap)",
-    "genre": "J-Trap",
-    "plays": 814
+    "plays": 1400
   },
   {
     "id": "SpqqsrXOvPk",
     "title": "Kōgan no Yōko 紅眼の妖狐 (J-Trap)",
     "genre": "J-Trap",
-    "plays": 991
+    "plays": 1000
   },
   {
     "id": "qMrqLr9idc0",
     "title": "Futomei",
     "genre": "J-Trap",
-    "plays": 54
+    "plays": 58
   },
   {
-    "id": "0R9rzNnoe9s",
-    "title": "Fuman 不満 (J-Trap)",
-    "genre": "J-Trap",
-    "plays": 10000
+    "id": "kO1pRW0_oug",
+    "title": "Matsunaga Yoshiyo 松永圭代 (GΛRĀN)",
+    "genre": "GΛRĀN",
+    "plays": 12000
   },
   {
-    "id": "Ye8zjpQrMTQ",
-    "title": "Kanō",
+    "id": "0XzRSIgB9wU",
+    "title": "Rekka no Kokoro 烈火の心 (Japanese Trap)",
     "genre": "J-Trap",
-    "plays": 927
+    "plays": 3900
   },
   {
-    "id": "JX2Xdh6oJK0",
-    "title": "Fuon-na",
+    "id": "GCv-Vx_S0hk",
+    "title": "Odaiko 大太鼓 (J-Trap)",
     "genre": "J-Trap",
-    "plays": 719
-  },
-  {
-    "id": "g2wkt9TDojc",
-    "title": "Kedamono",
-    "genre": "J-Trap",
-    "plays": 1100
+    "plays": 1200
   },
   {
     "id": "KhZp1hoOSlg",
@@ -156,34 +120,64 @@
     "plays": 19000
   },
   {
-    "id": "iKktxviQl_c",
-    "title": "Ganko",
-    "genre": "J-Trap",
-    "plays": 1700
-  },
-  {
-    "id": "FRAEFoRDUhA",
-    "title": "Distressed Hōfuku (GΛRĀN)",
-    "genre": "GΛRĀN",
-    "plays": 760
-  },
-  {
-    "id": "UXFeyY3HeEE",
-    "title": "Hollow Gabimaru (GΛRĀN)",
-    "genre": "GΛRĀN",
-    "plays": 1700
-  },
-  {
     "id": "vDilCbYo84Y",
     "title": "Genin 下忍 (J-Trap)",
     "genre": "J-Trap",
     "plays": 2900
   },
   {
+    "id": "93WCfBwh73o",
+    "title": "Sugoku すごく (J-Trap)",
+    "genre": "J-Trap",
+    "plays": 30000
+  },
+  {
+    "id": "g2wkt9TDojc",
+    "title": "Kedamono",
+    "genre": "J-Trap",
+    "plays": 1100
+  },
+  {
+    "id": "36lcGaGp3rI",
+    "title": "Kenson",
+    "genre": "J-Trap",
+    "plays": 435
+  },
+  {
+    "id": "iKktxviQl_c",
+    "title": "Ganko",
+    "genre": "J-Trap",
+    "plays": 1700
+  },
+  {
+    "id": "Ye8zjpQrMTQ",
+    "title": "Kanō",
+    "genre": "J-Trap",
+    "plays": 929
+  },
+  {
+    "id": "DbngCgVBQzU",
+    "title": "Buki ぶき(J-Trap)",
+    "genre": "J-Trap",
+    "plays": 817
+  },
+  {
     "id": "vrpbNZhyMvw",
     "title": "Daijoubu Disgrace (GΛRĀN)",
     "genre": "GΛRĀN",
-    "plays": 611
+    "plays": 624
+  },
+  {
+    "id": "0R9rzNnoe9s",
+    "title": "Fuman 不満 (J-Trap)",
+    "genre": "J-Trap",
+    "plays": 10000
+  },
+  {
+    "id": "YVlMRiL0Xyc",
+    "title": "Mirage Beast (Djent)",
+    "genre": "Djent",
+    "plays": 17000
   },
   {
     "id": "wgx0Q8Gsh5Q",
@@ -192,22 +186,22 @@
     "plays": 2800
   },
   {
-    "id": "eQGSWkoKgvI",
-    "title": "Take Me To Tengoku (GΛRĀN)",
+    "id": "UXFeyY3HeEE",
+    "title": "Hollow Gabimaru (GΛRĀN)",
     "genre": "GΛRĀN",
-    "plays": 403
+    "plays": 1700
   },
   {
-    "id": "36lcGaGp3rI",
-    "title": "Kenson",
+    "id": "eJU41bqccRM",
+    "title": "Kokyu 呼吸 (J-Trap)",
     "genre": "J-Trap",
-    "plays": 434
+    "plays": 890
   },
   {
-    "id": "ePjyZ3mVDMw",
-    "title": "Perdida (Synthwave)",
-    "genre": "Synthwave",
-    "plays": 1400
+    "id": "o80AOUj9fsQ",
+    "title": "Ryūko Bushin 龍虎武神 (Japanese Trap)",
+    "genre": "J-Trap",
+    "plays": 433
   },
   {
     "id": "_Vu3bP897nA",
@@ -222,154 +216,46 @@
     "plays": 1200
   },
   {
-    "id": "YVlMRiL0Xyc",
-    "title": "Mirage Beast (Djent)",
-    "genre": "Djent",
-    "plays": 17000
-  },
-  {
-    "id": "o80AOUj9fsQ",
-    "title": "Ryūko Bushin 龍虎武神 (Japanese Trap)",
-    "genre": "J-Trap",
-    "plays": 424
-  },
-  {
-    "id": "IyJWhKDwvXs",
-    "title": "Hatamoto 旗本 (J-Trap)",
-    "genre": "J-Trap",
-    "plays": 8800
-  },
-  {
-    "id": "0ThvdNSedl4",
-    "title": "Unmei Shūrai 運命襲来 (GΛRĀN)",
-    "genre": "GΛRĀN",
-    "plays": 1200
-  },
-  {
-    "id": "IAJHKMdmTYY",
-    "title": "Ankokumen",
-    "genre": "J-Trap",
-    "plays": 923
-  },
-  {
-    "id": "q7kEG6X-WZU",
-    "title": "Disencourage Oni",
-    "genre": "J-Trap",
-    "plays": 431
-  },
-  {
-    "id": "d8v8h58I2WE",
-    "title": "AMATERASU 天照 (KΛMI PHONK)",
-    "genre": "Kami Phonk",
-    "plays": 4700
-  },
-  {
-    "id": "cJsppVsemT4",
-    "title": "Piero ピエロ (J-Trap)",
-    "genre": "J-Trap",
-    "plays": 758
-  },
-  {
-    "id": "eJU41bqccRM",
-    "title": "Kokyu 呼吸 (J-Trap)",
-    "genre": "J-Trap",
-    "plays": 890
-  },
-  {
-    "id": "kXO6nWcQ2ok",
-    "title": "Shinsetsu 親切 (J-Trap)",
-    "genre": "J-Trap",
-    "plays": 1700
-  },
-  {
-    "id": "vkw992K3SyU",
-    "title": "Hitogoroshi 人殺し (J-Trap)",
-    "genre": "J-Trap",
-    "plays": 1400
-  },
-  {
-    "id": "hkglaoYLnwY",
-    "title": "Shippatsu suru 出発する (J-Trap)",
-    "genre": "J-Trap",
-    "plays": 632
-  },
-  {
-    "id": "rsNIcHiJYsE",
-    "title": "Mendokusai 面倒 (Japananese Trap)",
-    "genre": "J-Trap",
-    "plays": 10000
-  },
-  {
-    "id": "EflIJTQuWQk",
-    "title": "Akuma 悪魔 (J-Trap)",
-    "genre": "J-Trap",
-    "plays": 308
-  },
-  {
     "id": "Gxng6GmgInc",
     "title": "Kiryū 鬼龍 (GΛRĀN)",
     "genre": "GΛRĀN",
     "plays": 1300
   },
   {
-    "id": "QxvXtclFGME",
-    "title": "Jingi",
-    "genre": "J-Trap",
-    "plays": 1000
-  },
-  {
-    "id": "fJJqkHbuHss",
-    "title": "Ryūbara 竜薔薇 (J-Trap)",
-    "genre": "J-Trap",
-    "plays": 2100
-  },
-  {
-    "id": "VWaPrlLcJeY",
-    "title": "Gaikotsu Shōgun 骸骨将軍 (GΛRĀN)",
+    "id": "FRAEFoRDUhA",
+    "title": "Distressed Hōfuku (GΛRĀN)",
     "genre": "GΛRĀN",
-    "plays": 860
+    "plays": 764
   },
   {
-    "id": "aowafKQzCMc",
-    "title": "Akaki Katana 赤き刀 (Japanese Trap)",
-    "genre": "J-Trap",
-    "plays": 1700
-  },
-  {
-    "id": "IrwY3aI40zo",
-    "title": "Torou",
-    "genre": "J-Trap",
-    "plays": 2200
-  },
-  {
-    "id": "nCULmsza7bM",
-    "title": "Yoru o Kurau Mono 夜を喰らう者 (GΛRĀN)",
+    "id": "eQGSWkoKgvI",
+    "title": "Take Me To Tengoku (GΛRĀN)",
     "genre": "GΛRĀN",
-    "plays": 1200
+    "plays": 410
   },
   {
-    "id": "oWkClXgy04s",
-    "title": "Tataku 叩く (J-Trap)",
+    "id": "q7kEG6X-WZU",
+    "title": "Disencourage Oni",
     "genre": "J-Trap",
-    "plays": 888
+    "plays": 437
   },
   {
-    "id": "ehb_eu1_gEA",
-    "title": "Shinigami Matsuri 死神祭り (GΛRĀN)",
-    "genre": "GΛRĀN",
-    "plays": 3000
-  },
-  {
-    "id": "sq1lZqgo38k",
-    "title": "Shugo Tenshi 守護天使 (GΛRĀN)",
-    "genre": "GΛRĀN",
-    "plays": 1200
+    "id": "ePjyZ3mVDMw",
+    "title": "Perdida (Synthwave)",
+    "genre": "Synthwave",
+    "plays": 1400
   },
   {
     "id": "VxcyhsgMmK4",
     "title": "Yume 夢 (J-Trap)",
     "genre": "J-Trap",
-    "plays": 654
+    "plays": 662
+  },
+  {
+    "id": "hkglaoYLnwY",
+    "title": "Shippatsu suru 出発する (J-Trap)",
+    "genre": "J-Trap",
+    "plays": 638
   },
   {
     "id": "GqSvvg42q7w",
@@ -378,176 +264,38 @@
     "plays": 3400
   },
   {
-    "id": "KFYwcLgt5C8",
-    "title": "Kyomu no Sekai 虚無の世界 (J-Trap)",
+    "id": "IrwY3aI40zo",
+    "title": "Torou",
     "genre": "J-Trap",
-    "plays": 1700
-  },
-  {
-    "id": "TaSsGXh7nHM",
-    "title": "Ōzaru 大猿 (J-Trap)",
-    "genre": "J-Trap",
-    "plays": 1600
-  },
-  {
-    "id": "7qzW7vWP5oE",
-    "title": "Dead Hōrō (GΛRĀN)",
-    "genre": "GΛRĀN",
-    "plays": 420
-  },
-  {
-    "id": "VfNyGQ8Zwbs",
-    "title": "Zan 斬 (J-Trap)",
-    "genre": "J-Trap",
-    "plays": 1000
-  },
-  {
-    "id": "Y7YrQ2dcSMQ",
-    "title": "Kimyō",
-    "genre": "J-Trap",
-    "plays": 265
-  },
-  {
-    "id": "jtV3Nus4Ras",
-    "title": "Yurei Despise (J-Metal)",
-    "genre": "J-Metal",
-    "plays": 1800
-  },
-  {
-    "id": "s9ENhKXW7is",
-    "title": "Sayōnara 左様なら (J-Trap)",
-    "genre": "J-Trap",
-    "plays": 2500
-  },
-  {
-    "id": "ovCrFbLTFk4",
-    "title": "Medaka 目高",
-    "genre": "J-Trap",
-    "plays": 1000
-  },
-  {
-    "id": "E1ACsInG-PE",
-    "title": "Norite Ghost (GΛRĀN)",
-    "genre": "GΛRĀN",
     "plays": 2200
   },
   {
-    "id": "XoFkztNFoJk",
-    "title": "Dannen Suru 断念する (Japanese Trap)",
+    "id": "IAJHKMdmTYY",
+    "title": "Ankokumen",
     "genre": "J-Trap",
-    "plays": 3200
+    "plays": 923
   },
   {
-    "id": "UVeavvA3qt4",
-    "title": "Hantai 反対 (J-Trap)",
+    "id": "rsNIcHiJYsE",
+    "title": "Mendokusai 面倒 (Japananese Trap)",
     "genre": "J-Trap",
-    "plays": 1500
+    "plays": 10000
   },
   {
-    "id": "VEtibi3B8uE",
-    "title": "Ryūgai 龍骸 (GΛRĀN)",
-    "genre": "GΛRĀN",
-    "plays": 1800
-  },
-  {
-    "id": "QftcjTSOH6w",
-    "title": "Ushio to Tora 潮と虎 (Japanese Trap)",
+    "id": "JX2Xdh6oJK0",
+    "title": "Fuon-na",
     "genre": "J-Trap",
-    "plays": 1200
+    "plays": 720
   },
   {
-    "id": "BfS3c2d_Tac",
-    "title": "Fuhai-dō 腐敗道 (J-Trap)",
-    "genre": "J-Trap",
-    "plays": 435
-  },
-  {
-    "id": "KVLycGg4skA",
-    "title": "Kibō 希望 (J-Trap)",
-    "genre": "J-Trap",
-    "plays": 3400
-  },
-  {
-    "id": "Vo68cRmsjE8",
-    "title": "Seishinbyō 精神病 (J-Trap)",
-    "genre": "J-Trap",
-    "plays": 521
-  },
-  {
-    "id": "1Pw3LN6861g",
-    "title": "Obake Rider (Japanese Metal)",
-    "genre": "J-Metal",
-    "plays": 3900
-  },
-  {
-    "id": "EqjfKTexcDo",
-    "title": "Sakura Sakura さくら さくら (J-Trap)",
-    "genre": "J-Trap",
-    "plays": 773
-  },
-  {
-    "id": "arD2EsdLCrA",
-    "title": "Atsuryoku 圧力 (J-Trap)",
-    "genre": "J-Trap",
-    "plays": 1100
-  },
-  {
-    "id": "jShERqSCgAE",
-    "title": "Zeni Oni (KΛMI PHONK)",
-    "genre": "Kami Phonk",
-    "plays": 699
-  },
-  {
-    "id": "rfzzdCe-fzo",
-    "title": "Shitsubou",
-    "genre": "J-Trap",
-    "plays": 1900
-  },
-  {
-    "id": "KR6mbzNfIPc",
-    "title": "Yabai やばい (Japanese Trap)",
-    "genre": "J-Trap",
-    "plays": 1200
-  },
-  {
-    "id": "l2xpNyYP6LI",
-    "title": "Jigoku no Hone 地獄の骨 (GΛRĀN)",
-    "genre": "GΛRĀN",
-    "plays": 1000
-  },
-  {
-    "id": "KoGXpRkPQ8U",
-    "title": "Kodoku na Tabi 孤独な旅 (Japanese Trap)",
-    "genre": "J-Trap",
-    "plays": 1200
-  },
-  {
-    "id": "Oo2zo-_qxqU",
-    "title": "Kabuto 兜 (J-Trap)",
-    "genre": "J-Trap",
-    "plays": 6100
-  },
-  {
-    "id": "Xi0KrV2Yhg4",
-    "title": "Hangeki 反撃 (J-Trap)",
+    "id": "vkw992K3SyU",
+    "title": "Hitogoroshi 人殺し (J-Trap)",
     "genre": "J-Trap",
     "plays": 1400
   },
   {
-    "id": "FLFiyU7V614",
-    "title": "Anata",
-    "genre": "J-Trap",
-    "plays": 43
-  },
-  {
-    "id": "AFg4qzFinzE",
-    "title": "Sexy Majin (GΛRĀN)",
-    "genre": "GΛRĀN",
-    "plays": 20
-  },
-  {
-    "id": "WfndlSKoRKc",
-    "title": "Ninjutsu 忍術 (J-Trap)",
+    "id": "TaSsGXh7nHM",
+    "title": "Ōzaru 大猿 (J-Trap)",
     "genre": "J-Trap",
     "plays": 1600
   },
@@ -558,10 +306,202 @@
     "plays": 4600
   },
   {
+    "id": "QxvXtclFGME",
+    "title": "Jingi",
+    "genre": "J-Trap",
+    "plays": 1000
+  },
+  {
+    "id": "VWaPrlLcJeY",
+    "title": "Gaikotsu Shōgun 骸骨将軍 (GΛRĀN)",
+    "genre": "GΛRĀN",
+    "plays": 862
+  },
+  {
+    "id": "EflIJTQuWQk",
+    "title": "Akuma 悪魔 (J-Trap)",
+    "genre": "J-Trap",
+    "plays": 314
+  },
+  {
+    "id": "kXO6nWcQ2ok",
+    "title": "Shinsetsu 親切 (J-Trap)",
+    "genre": "J-Trap",
+    "plays": 1700
+  },
+  {
+    "id": "oWkClXgy04s",
+    "title": "Tataku 叩く (J-Trap)",
+    "genre": "J-Trap",
+    "plays": 894
+  },
+  {
+    "id": "VfNyGQ8Zwbs",
+    "title": "Zan 斬 (J-Trap)",
+    "genre": "J-Trap",
+    "plays": 1000
+  },
+  {
+    "id": "jShERqSCgAE",
+    "title": "Zeni Oni (KΛMI PHONK)",
+    "genre": "Kami Phonk",
+    "plays": 699
+  },
+  {
+    "id": "sq1lZqgo38k",
+    "title": "Shugo Tenshi 守護天使 (GΛRĀN)",
+    "genre": "GΛRĀN",
+    "plays": 1200
+  },
+  {
+    "id": "0ThvdNSedl4",
+    "title": "Unmei Shūrai 運命襲来 (GΛRĀN)",
+    "genre": "GΛRĀN",
+    "plays": 1300
+  },
+  {
+    "id": "XoFkztNFoJk",
+    "title": "Dannen Suru 断念する (Japanese Trap)",
+    "genre": "J-Trap",
+    "plays": 3200
+  },
+  {
+    "id": "EqjfKTexcDo",
+    "title": "Sakura Sakura さくら さくら (J-Trap)",
+    "genre": "J-Trap",
+    "plays": 773
+  },
+  {
+    "id": "UVeavvA3qt4",
+    "title": "Hantai 反対 (J-Trap)",
+    "genre": "J-Trap",
+    "plays": 1500
+  },
+  {
+    "id": "d8v8h58I2WE",
+    "title": "AMATERASU 天照 (KΛMI PHONK)",
+    "genre": "Kami Phonk",
+    "plays": 4700
+  },
+  {
+    "id": "IyJWhKDwvXs",
+    "title": "Hatamoto 旗本 (J-Trap)",
+    "genre": "J-Trap",
+    "plays": 8800
+  },
+  {
+    "id": "l2xpNyYP6LI",
+    "title": "Jigoku no Hone 地獄の骨 (GΛRĀN)",
+    "genre": "GΛRĀN",
+    "plays": 1000
+  },
+  {
+    "id": "fJJqkHbuHss",
+    "title": "Ryūbara 竜薔薇 (J-Trap)",
+    "genre": "J-Trap",
+    "plays": 2100
+  },
+  {
+    "id": "Y7YrQ2dcSMQ",
+    "title": "Kimyō",
+    "genre": "J-Trap",
+    "plays": 265
+  },
+  {
+    "id": "AFg4qzFinzE",
+    "title": "Sexy Majin (GΛRĀN)",
+    "genre": "GΛRĀN",
+    "plays": 23
+  },
+  {
+    "id": "KFYwcLgt5C8",
+    "title": "Kyomu no Sekai 虚無の世界 (J-Trap)",
+    "genre": "J-Trap",
+    "plays": 1700
+  },
+  {
+    "id": "jtV3Nus4Ras",
+    "title": "Yurei Despise (J-Metal)",
+    "genre": "J-Metal",
+    "plays": 1800
+  },
+  {
+    "id": "aowafKQzCMc",
+    "title": "Akaki Katana 赤き刀 (Japanese Trap)",
+    "genre": "J-Trap",
+    "plays": 1700
+  },
+  {
+    "id": "7qzW7vWP5oE",
+    "title": "Dead Hōrō (GΛRĀN)",
+    "genre": "GΛRĀN",
+    "plays": 420
+  },
+  {
+    "id": "FSR9ugl-K8g",
+    "title": "Kami Retribution (GΛRĀN)",
+    "genre": "GΛRĀN",
+    "plays": 798
+  },
+  {
+    "id": "1Pw3LN6861g",
+    "title": "Obake Rider (Japanese Metal)",
+    "genre": "J-Metal",
+    "plays": 4000
+  },
+  {
     "id": "K0KMdypdtXQ",
     "title": "Carbon Rokujuichi (GΛRĀN)",
     "genre": "GΛRĀN",
     "plays": 212
+  },
+  {
+    "id": "nCULmsza7bM",
+    "title": "Yoru o Kurau Mono 夜を喰らう者 (GΛRĀN)",
+    "genre": "GΛRĀN",
+    "plays": 1200
+  },
+  {
+    "id": "KoGXpRkPQ8U",
+    "title": "Kodoku na Tabi 孤独な旅 (Japanese Trap)",
+    "genre": "J-Trap",
+    "plays": 1200
+  },
+  {
+    "id": "Vo68cRmsjE8",
+    "title": "Seishinbyō 精神病 (J-Trap)",
+    "genre": "J-Trap",
+    "plays": 521
+  },
+  {
+    "id": "ehb_eu1_gEA",
+    "title": "Shinigami Matsuri 死神祭り (GΛRĀN)",
+    "genre": "GΛRĀN",
+    "plays": 3000
+  },
+  {
+    "id": "Xi0KrV2Yhg4",
+    "title": "Hangeki 反撃 (J-Trap)",
+    "genre": "J-Trap",
+    "plays": 1400
+  },
+  {
+    "id": "VEtibi3B8uE",
+    "title": "Ryūgai 龍骸 (GΛRĀN)",
+    "genre": "GΛRĀN",
+    "plays": 1800
+  },
+  {
+    "id": "BfS3c2d_Tac",
+    "title": "Fuhai-dō 腐敗道 (J-Trap)",
+    "genre": "J-Trap",
+    "plays": 435
+  },
+  {
+    "id": "ovCrFbLTFk4",
+    "title": "Medaka 目高",
+    "genre": "J-Trap",
+    "plays": 1000
   },
   {
     "id": "32DpTTFg9kE",
@@ -570,40 +510,46 @@
     "plays": 1000
   },
   {
+    "id": "GxyzmJizhEk",
+    "title": "Ninpō 忍法 (J-Trap)",
+    "genre": "J-Trap",
+    "plays": 1800
+  },
+  {
+    "id": "RNZHHdjnWjM",
+    "title": "You Flow into me Boku wa Umi (GΛRĀN)",
+    "genre": "GΛRĀN",
+    "plays": 2200
+  },
+  {
+    "id": "QftcjTSOH6w",
+    "title": "Ushio to Tora 潮と虎 (Japanese Trap)",
+    "genre": "J-Trap",
+    "plays": 1200
+  },
+  {
+    "id": "s9ENhKXW7is",
+    "title": "Sayōnara 左様なら (J-Trap)",
+    "genre": "J-Trap",
+    "plays": 2500
+  },
+  {
+    "id": "uw69nEP89Vg",
+    "title": "Fushi no Ōkami 不死の狼 (GΛRĀN)",
+    "genre": "GΛRĀN",
+    "plays": 1100
+  },
+  {
     "id": "gkCw6NRUAtU",
     "title": "Shihai",
     "genre": "J-Trap",
     "plays": 159
   },
   {
-    "id": "FQew5LUFv5Q",
-    "title": "Iyatsukan",
-    "genre": "J-Trap",
-    "plays": 987
-  },
-  {
-    "id": "kwpylrvIx7g",
-    "title": "Shinryaku",
-    "genre": "J-Trap",
-    "plays": 1000
-  },
-  {
-    "id": "KMHMLsvaIT4",
-    "title": "Shura 修羅 (Japanese Trap)",
-    "genre": "J-Trap",
-    "plays": 5600
-  },
-  {
-    "id": "FSR9ugl-K8g",
-    "title": "Kami Retribution (GΛRĀN)",
-    "genre": "GΛRĀN",
-    "plays": 792
-  },
-  {
-    "id": "TwTjWoAYGC4",
-    "title": "Zen 禅 (Japanese Trap)",
-    "genre": "J-Trap",
-    "plays": 538
+    "id": "Kp2dbXzrFSw",
+    "title": "Hollow (Djent)",
+    "genre": "Djent",
+    "plays": 936
   },
   {
     "id": "B4KjlOv2iMI",
@@ -612,10 +558,244 @@
     "plays": 1000
   },
   {
+    "id": "WfndlSKoRKc",
+    "title": "Ninjutsu 忍術 (J-Trap)",
+    "genre": "J-Trap",
+    "plays": 1600
+  },
+  {
+    "id": "arD2EsdLCrA",
+    "title": "Atsuryoku 圧力 (J-Trap)",
+    "genre": "J-Trap",
+    "plays": 1100
+  },
+  {
+    "id": "NaCAwNvBjYw",
+    "title": "Tachiagaru",
+    "genre": "J-Trap",
+    "plays": 720
+  },
+  {
+    "id": "2ipn513Zemw",
+    "title": "Eternal Bushi (GΛRĀN)",
+    "genre": "GΛRĀN",
+    "plays": 1300
+  },
+  {
+    "id": "e1C_TxarPGw",
+    "title": "Kotowaru my Life (Japanese Metal)",
+    "genre": "J-Metal",
+    "plays": 1300
+  },
+  {
+    "id": "KMHMLsvaIT4",
+    "title": "Shura 修羅 (Japanese Trap)",
+    "genre": "J-Trap",
+    "plays": 5600
+  },
+  {
+    "id": "WRcApc-EvNc",
+    "title": "Fractured Kikagaku (GΛRĀN)",
+    "genre": "GΛRĀN",
+    "plays": 397
+  },
+  {
+    "id": "Oo2zo-_qxqU",
+    "title": "Kabuto 兜 (J-Trap)",
+    "genre": "J-Trap",
+    "plays": 6100
+  },
+  {
+    "id": "XuXY3IAIQ34",
+    "title": "Bite your Tongue (Djent)",
+    "genre": "Djent",
+    "plays": 7300
+  },
+  {
+    "id": "1n4gj1NIbpo",
+    "title": "Dora 鑼 (J-Trap)",
+    "genre": "J-Trap",
+    "plays": 1400
+  },
+  {
+    "id": "6frvPqvXMlg",
+    "title": "Reikoku Mind (GΛRĀN)",
+    "genre": "GΛRĀN",
+    "plays": 1000
+  },
+  {
+    "id": "kwpylrvIx7g",
+    "title": "Shinryaku",
+    "genre": "J-Trap",
+    "plays": 1000
+  },
+  {
+    "id": "lS3lDpwArno",
+    "title": "Mujihi 無慈悲 (J-Trap)",
+    "genre": "J-Trap",
+    "plays": 1500
+  },
+  {
+    "id": "zuefEdz7aIQ",
+    "title": "Inferiority Complex (Djent)",
+    "genre": "Djent",
+    "plays": 2600
+  },
+  {
+    "id": "rfzzdCe-fzo",
+    "title": "Shitsubou",
+    "genre": "J-Trap",
+    "plays": 1900
+  },
+  {
+    "id": "-idI30NsayA",
+    "title": "Gōka 業火 (GΛRĀN)",
+    "genre": "GΛRĀN",
+    "plays": 1400
+  },
+  {
+    "id": "TKqfseUS6pc",
+    "title": "Onryō 怨霊 (J-Trap)",
+    "genre": "J-Trap",
+    "plays": 943
+  },
+  {
+    "id": "gvR0gJuCCDc",
+    "title": "Kakatte Koi かかってこい (J-Trap)",
+    "genre": "J-Trap",
+    "plays": 2200
+  },
+  {
+    "id": "FQew5LUFv5Q",
+    "title": "Iyatsukan",
+    "genre": "J-Trap",
+    "plays": 988
+  },
+  {
+    "id": "RAalW1hMQDU",
+    "title": "Shinri-sen 心理戦 (J-Trap)",
+    "genre": "J-Trap",
+    "plays": 2000
+  },
+  {
+    "id": "TwTjWoAYGC4",
+    "title": "Zen 禅 (Japanese Trap)",
+    "genre": "J-Trap",
+    "plays": 544
+  },
+  {
+    "id": "UUiMKIDMOWc",
+    "title": "Stubborn Vision (Djent)",
+    "genre": "Djent",
+    "plays": 1000
+  },
+  {
+    "id": "VfrGFPSC_gM",
+    "title": "Kotsuzan Mai 骨斬舞 (Japanese Trap)",
+    "genre": "J-Trap",
+    "plays": 837
+  },
+  {
+    "id": "rwc_M0fCbUI",
+    "title": "Wide Open (Djent)",
+    "genre": "Djent",
+    "plays": 1400
+  },
+  {
+    "id": "-WpOhWpRfZE",
+    "title": "Umi ga Kusaru 海が腐る (J-Trap)",
+    "genre": "J-Trap",
+    "plays": 1800
+  },
+  {
+    "id": "r1lYt3CScRA",
+    "title": "Pride Entity (Djent)",
+    "genre": "Djent",
+    "plays": 2700
+  },
+  {
+    "id": "yjxOBizexK8",
+    "title": "Loneliness Jitsugen (GΛRĀN)",
+    "genre": "GΛRĀN",
+    "plays": 705
+  },
+  {
+    "id": "CewlC-xscLg",
+    "title": "Heya no Naka no Zou 部屋の中の象 (GΛRĀN)",
+    "genre": "GΛRĀN",
+    "plays": 128
+  },
+  {
+    "id": "cJsppVsemT4",
+    "title": "Piero ピエロ (J-Trap)",
+    "genre": "J-Trap",
+    "plays": 759
+  },
+  {
+    "id": "IV5SvKavw3o",
+    "title": "Shūmatsu no Oni 終末ノ鬼 (GΛRĀN)",
+    "genre": "GΛRĀN",
+    "plays": 994
+  },
+  {
+    "id": "E1ACsInG-PE",
+    "title": "Norite Ghost (GΛRĀN)",
+    "genre": "GΛRĀN",
+    "plays": 2200
+  },
+  {
+    "id": "RpPInFg8bBI",
+    "title": "Broken Zenshin (GΛRĀN)",
+    "genre": "GΛRĀN",
+    "plays": 454
+  },
+  {
+    "id": "QcBmhYZAutg",
+    "title": "Tired of Being Tired (Japanese Trap)",
+    "genre": "J-Trap",
+    "plays": 906
+  },
+  {
+    "id": "h_vTtmGJyTg",
+    "title": "Honō Michibiki - 炎導き",
+    "genre": "J-Trap",
+    "plays": 1100
+  },
+  {
+    "id": "bWJbBImj-MA",
+    "title": "Taihai sekai no Tabi 退廃世界の旅 (J-Trap)",
+    "genre": "J-Trap",
+    "plays": 1600
+  },
+  {
     "id": "RCySbCKWIb4",
     "title": "Tetorisu テトリス (J-Trap)",
     "genre": "J-Trap",
     "plays": 571
+  },
+  {
+    "id": "VwwYGilahBY",
+    "title": "Ochita Eikō 堕ちた栄光 (Japanese Trap)",
+    "genre": "J-Trap",
+    "plays": 1900
+  },
+  {
+    "id": "fZr05POJjHk",
+    "title": "Gorogoro ゴロゴロ (Japanese Trap)",
+    "genre": "J-Trap",
+    "plays": 657
+  },
+  {
+    "id": "FLFiyU7V614",
+    "title": "Anata",
+    "genre": "J-Trap",
+    "plays": 45
+  },
+  {
+    "id": "FHIGUrfD3mU",
+    "title": "Akai Kyomu 紅い虚無 (GΛRĀN)",
+    "genre": "GΛRĀN",
+    "plays": 466
   },
   {
     "id": "mVVgbRiF_D8",
@@ -627,175 +807,7 @@
     "id": "m9FErZihabI",
     "title": "Domínio (Synthwave)",
     "genre": "Synthwave",
-    "plays": 429
-  },
-  {
-    "id": "-idI30NsayA",
-    "title": "Gōka 業火 (GΛRĀN)",
-    "genre": "GΛRĀN",
-    "plays": 1400
-  },
-  {
-    "id": "nKxOWUTYVi0",
-    "title": "Onshirazu 恩知らず (J-Trap)",
-    "genre": "J-Trap",
-    "plays": 1000
-  },
-  {
-    "id": "rwc_M0fCbUI",
-    "title": "Wide Open (Djent)",
-    "genre": "Djent",
-    "plays": 1400
-  },
-  {
-    "id": "uw69nEP89Vg",
-    "title": "Fushi no Ōkami 不死の狼 (GΛRĀN)",
-    "genre": "GΛRĀN",
-    "plays": 1100
-  },
-  {
-    "id": "61uWa_ono-E",
-    "title": "Boss Tsuita (GΛRĀN)",
-    "genre": "GΛRĀN",
-    "plays": 1900
-  },
-  {
-    "id": "NaCAwNvBjYw",
-    "title": "Tachiagaru",
-    "genre": "J-Trap",
-    "plays": 720
-  },
-  {
-    "id": "e1C_TxarPGw",
-    "title": "Kotowaru my Life (Japanese Metal)",
-    "genre": "J-Metal",
-    "plays": 1300
-  },
-  {
-    "id": "h_vTtmGJyTg",
-    "title": "Honō Michibiki - 炎導き",
-    "genre": "J-Trap",
-    "plays": 1100
-  },
-  {
-    "id": "WRcApc-EvNc",
-    "title": "Fractured Kikagaku (GΛRĀN)",
-    "genre": "GΛRĀN",
-    "plays": 397
-  },
-  {
-    "id": "GxyzmJizhEk",
-    "title": "Ninpō 忍法 (J-Trap)",
-    "genre": "J-Trap",
-    "plays": 1700
-  },
-  {
-    "id": "XuXY3IAIQ34",
-    "title": "Bite your Tongue (Djent)",
-    "genre": "Djent",
-    "plays": 7300
-  },
-  {
-    "id": "RNZHHdjnWjM",
-    "title": "You Flow into me Boku wa Umi (GΛRĀN)",
-    "genre": "GΛRĀN",
-    "plays": 2200
-  },
-  {
-    "id": "fZr05POJjHk",
-    "title": "Gorogoro ゴロゴロ (Japanese Trap)",
-    "genre": "J-Trap",
-    "plays": 657
-  },
-  {
-    "id": "lS3lDpwArno",
-    "title": "Mujihi 無慈悲 (J-Trap)",
-    "genre": "J-Trap",
-    "plays": 1500
-  },
-  {
-    "id": "-WpOhWpRfZE",
-    "title": "Umi ga Kusaru 海が腐る (J-Trap)",
-    "genre": "J-Trap",
-    "plays": 1800
-  },
-  {
-    "id": "H_dR47yaTm4",
-    "title": "Rasupūchin ラスプーチン (J-Trap)",
-    "genre": "J-Trap",
-    "plays": 532
-  },
-  {
-    "id": "j4QWwT5pQNw",
-    "title": "Oni Michi - 鬼道",
-    "genre": "J-Trap",
-    "plays": 760
-  },
-  {
-    "id": "yjxOBizexK8",
-    "title": "Loneliness Jitsugen (GΛRĀN)",
-    "genre": "GΛRĀN",
-    "plays": 705
-  },
-  {
-    "id": "gvR0gJuCCDc",
-    "title": "Kakatte Koi かかってこい (J-Trap)",
-    "genre": "J-Trap",
-    "plays": 2200
-  },
-  {
-    "id": "JvERQzkAfzU",
-    "title": "Bereavement (Djent)",
-    "genre": "Djent",
-    "plays": 691
-  },
-  {
-    "id": "QcBmhYZAutg",
-    "title": "Tired of Being Tired (Japanese Trap)",
-    "genre": "J-Trap",
-    "plays": 905
-  },
-  {
-    "id": "bWJbBImj-MA",
-    "title": "Taihai sekai no Tabi 退廃世界の旅 (J-Trap)",
-    "genre": "J-Trap",
-    "plays": 1600
-  },
-  {
-    "id": "o_R-6lBCrck",
-    "title": "Onnen no Yaiba 怨念の刃 (Japanese Trap)",
-    "genre": "J-Trap",
-    "plays": 379
-  },
-  {
-    "id": "eh8fSYH0iUo",
-    "title": "Musuko yo 息子よ (J-Trap)",
-    "genre": "J-Trap",
-    "plays": 1200
-  },
-  {
-    "id": "q4OJUd2HOQ8",
-    "title": "Saikyō Start (GΛRĀN)",
-    "genre": "GΛRĀN",
-    "plays": 1900
-  },
-  {
-    "id": "zuefEdz7aIQ",
-    "title": "Inferiority Complex (Djent)",
-    "genre": "Djent",
-    "plays": 2600
-  },
-  {
-    "id": "Eht6j8ZtK0k",
-    "title": "Shogun Rivals (GΛRĀN)",
-    "genre": "GΛRĀN",
-    "plays": 836
-  },
-  {
-    "id": "VfrGFPSC_gM",
-    "title": "Kotsuzan Mai 骨斬舞 (Japanese Trap)",
-    "genre": "J-Trap",
-    "plays": 837
+    "plays": 430
   },
   {
     "id": "EvwZ6k4_5LA",
@@ -804,22 +816,22 @@
     "plays": 3000
   },
   {
-    "id": "_GOAQXD3Trs",
-    "title": "Hell Priest (Djent)",
-    "genre": "Djent",
-    "plays": 1800
+    "id": "_7dqqLLr7Nc",
+    "title": "Munashīsa Field (GΛRĀN)",
+    "genre": "GΛRĀN",
+    "plays": 2000
   },
   {
-    "id": "FbKXhzBHwr4",
-    "title": "Memai めまい (J-Trap)",
+    "id": "5Xw_N9pEmRA",
+    "title": "Shishigami Menace (GΛRĀN)",
+    "genre": "GΛRĀN",
+    "plays": 923
+  },
+  {
+    "id": "H_dR47yaTm4",
+    "title": "Rasupūchin ラスプーチン (J-Trap)",
     "genre": "J-Trap",
-    "plays": 1400
-  },
-  {
-    "id": "r1lYt3CScRA",
-    "title": "Pride Entity (Djent)",
-    "genre": "Djent",
-    "plays": 2700
+    "plays": 531
   },
   {
     "id": "GCRDOmznmDM",
@@ -828,10 +840,28 @@
     "plays": 363
   },
   {
-    "id": "m4BAUT5he_c",
-    "title": "Silent Sakebi (GΛRĀN)",
+    "id": "KR6mbzNfIPc",
+    "title": "Yabai やばい (Japanese Trap)",
+    "genre": "J-Trap",
+    "plays": 1200
+  },
+  {
+    "id": "61uWa_ono-E",
+    "title": "Boss Tsuita (GΛRĀN)",
     "genre": "GΛRĀN",
     "plays": 1900
+  },
+  {
+    "id": "JvERQzkAfzU",
+    "title": "Bereavement (Djent)",
+    "genre": "Djent",
+    "plays": 693
+  },
+  {
+    "id": "fs4MGP5uvb8",
+    "title": "Guzen 偶然 (Japanese Trap)",
+    "genre": "J-Trap",
+    "plays": 468
   },
   {
     "id": "OL-sCEhN6dg",
@@ -840,64 +870,34 @@
     "plays": 1000
   },
   {
-    "id": "6frvPqvXMlg",
-    "title": "Reikoku Mind (GΛRĀN)",
+    "id": "q4OJUd2HOQ8",
+    "title": "Saikyō Start (GΛRĀN)",
     "genre": "GΛRĀN",
-    "plays": 1000
-  },
-  {
-    "id": "2ipn513Zemw",
-    "title": "Eternal Bushi (GΛRĀN)",
-    "genre": "GΛRĀN",
-    "plays": 1300
-  },
-  {
-    "id": "RAalW1hMQDU",
-    "title": "Shinri-sen 心理戦 (J-Trap)",
-    "genre": "J-Trap",
-    "plays": 2000
-  },
-  {
-    "id": "8FLJhcu9taI",
-    "title": "Shinobi 忍び (J-Trap)",
-    "genre": "J-Trap",
-    "plays": 1000
-  },
-  {
-    "id": "VwwYGilahBY",
-    "title": "Ochita Eikō 堕ちた栄光 (Japanese Trap)",
-    "genre": "J-Trap",
     "plays": 1900
   },
   {
-    "id": "1n4gj1NIbpo",
-    "title": "Dora 鑼 (J-Trap)",
-    "genre": "J-Trap",
-    "plays": 1400
-  },
-  {
-    "id": "YRNWKUWFF3g",
-    "title": "Seppuku 切腹 (Japanese Trap)",
-    "genre": "J-Trap",
-    "plays": 3900
-  },
-  {
-    "id": "plJTExiRa0I",
-    "title": "Mottainai 勿体無い (J-Trap)",
-    "genre": "J-Trap",
-    "plays": 408
-  },
-  {
-    "id": "CewlC-xscLg",
-    "title": "Heya no Naka no Zou 部屋の中の象 (GΛRĀN)",
+    "id": "boJVNszIPDY",
+    "title": "Yami Legion (GΛRĀN)",
     "genre": "GΛRĀN",
-    "plays": 128
+    "plays": 1300
   },
   {
     "id": "7JIhCPC7ZK0",
     "title": "Yamato 大和 (J-Trap)",
     "genre": "J-Trap",
     "plays": 1100
+  },
+  {
+    "id": "KVLycGg4skA",
+    "title": "Kibō 希望 (J-Trap)",
+    "genre": "J-Trap",
+    "plays": 3400
+  },
+  {
+    "id": "_l9RV1REkvQ",
+    "title": "Yasumu 休む (J-Trap)",
+    "genre": "J-Trap",
+    "plays": 4000
   },
   {
     "id": "oZ0xuH-_O8Y",
@@ -921,7 +921,7 @@
     "id": "I0YbdpN2m2A",
     "title": "Muan | J-Trap",
     "genre": "J-Trap",
-    "plays": 262
+    "plays": 263
   },
   {
     "id": "gBr7Y7Z2xvI",
@@ -933,7 +933,7 @@
     "id": "rqcxcm-53fo",
     "title": "Shizuka | J-Trap",
     "genre": "J-Trap",
-    "plays": 419
+    "plays": 420
   },
   {
     "id": "31VmhNnqQBQ",
@@ -945,7 +945,7 @@
     "id": "6y3L8b7wkSc",
     "title": "Bakemono | J-Trap",
     "genre": "J-Trap",
-    "plays": 155
+    "plays": 156
   },
   {
     "id": "7fIKwAeETYY",
@@ -963,7 +963,7 @@
     "id": "U2soPcfyTdY",
     "title": "Horo-sha | J-Trap",
     "genre": "J-Trap",
-    "plays": 414
+    "plays": 416
   },
   {
     "id": "T7TlHR-8L10",
@@ -987,7 +987,7 @@
     "id": "b9DCLJacPvU",
     "title": "Tataku | J-Trap",
     "genre": "J-Trap",
-    "plays": 283
+    "plays": 284
   },
   {
     "id": "TE7LiEQR94E",
@@ -1017,7 +1017,7 @@
     "id": "sv0mk1-Rz3Y",
     "title": "Zankyō | J-Trap",
     "genre": "J-Trap",
-    "plays": 282
+    "plays": 284
   },
   {
     "id": "HILCiL5f_y8",
@@ -1077,7 +1077,7 @@
     "id": "8rFo497oBQc",
     "title": "Jigoku no Hone | GΛRĀN",
     "genre": "GΛRĀN",
-    "plays": 303
+    "plays": 304
   },
   {
     "id": "7-NFGS6BlzE",
@@ -1251,7 +1251,7 @@
     "id": "PPTrEDzwWcQ",
     "title": "Meido no Ō | GΛRĀN",
     "genre": "GΛRĀN",
-    "plays": 449
+    "plays": 451
   },
   {
     "id": "N_mGg810wxw",
@@ -1293,7 +1293,7 @@
     "id": "oRiXSIRnl7A",
     "title": "Zen | J-Trap",
     "genre": "J-Trap",
-    "plays": 234
+    "plays": 235
   },
   {
     "id": "Uw4TSa1jb8M",
@@ -1329,7 +1329,7 @@
     "id": "_9enAS8YJuM",
     "title": "Fushi no Ōkami | GΛRĀN",
     "genre": "GΛRĀN",
-    "plays": 211
+    "plays": 212
   },
   {
     "id": "cx7cp77CxeQ",
@@ -1359,7 +1359,7 @@
     "id": "XYHgVtH6YFg",
     "title": "Kowareta Kamen | J-Trap",
     "genre": "J-Trap",
-    "plays": 669
+    "plays": 670
   },
   {
     "id": "bUb5V_8XxnI",
@@ -1396,6 +1396,12 @@
     "title": "Shinigami no Ken | J-Trap",
     "genre": "J-Trap",
     "plays": 1000
+  },
+  {
+    "id": "va_5lWdFe0g",
+    "title": "Shogun Rivals | GΛRĀN",
+    "genre": "GΛRĀN",
+    "plays": 324
   },
   {
     "id": "VSKBzhQqPB4",
@@ -1458,12 +1464,6 @@
     "plays": 151
   },
   {
-    "id": "LFvS3uij-ck",
-    "title": "Yami Legion | GΛRĀN",
-    "genre": "GΛRĀN",
-    "plays": 404
-  },
-  {
     "id": "6xJhtNt9aJ4",
     "title": "Gorogoro | J-Trap",
     "genre": "J-Trap",
@@ -1491,7 +1491,7 @@
     "id": "bbSWePJEXCU",
     "title": "Deal for a Dream | Djent",
     "genre": "Djent",
-    "plays": 193
+    "plays": 194
   },
   {
     "id": "AXhCjD4JgZ0",
@@ -1504,6 +1504,12 @@
     "title": "Tsuzukeru | J-Trap",
     "genre": "J-Trap",
     "plays": 1100
+  },
+  {
+    "id": "VX4-P88YNUQ",
+    "title": "Silent Sakebi | GΛRĀN",
+    "genre": "GΛRĀN",
+    "plays": 353
   },
   {
     "id": "C-8C3ooJo2Y",
@@ -1528,12 +1534,6 @@
     "title": "Unstoppable Chikara | GΛRĀN",
     "genre": "GΛRĀN",
     "plays": 186
-  },
-  {
-    "id": "zie_ADR3LNc",
-    "title": "Stubborn Vision | Djent",
-    "genre": "Djent",
-    "plays": 543
   },
   {
     "id": "nAgYhje_0Ho",
@@ -1617,7 +1617,7 @@
     "id": "_uHoFPDuMdU",
     "title": "Maboroshi Illusion | GΛRĀN",
     "genre": "GΛRĀN",
-    "plays": 116
+    "plays": 117
   },
   {
     "id": "IygZsAB2oXk",
@@ -1642,12 +1642,6 @@
     "title": "Yoshiki - Shattered Dreams (Prog Metal) - Sleep is for the Weak",
     "genre": "J-Trap",
     "plays": 170
-  },
-  {
-    "id": "Z5QeprXDzfE",
-    "title": "Munashīsa Field | GΛRĀN",
-    "genre": "GΛRĀN",
-    "plays": 536
   },
   {
     "id": "F-c2Vznvnyw",
@@ -1713,7 +1707,7 @@
     "id": "GxX7IOSiitc",
     "title": "Dora | J-Trap",
     "genre": "J-Trap",
-    "plays": 229
+    "plays": 230
   },
   {
     "id": "NYWrJAJ9XD4",
@@ -1881,7 +1875,7 @@
     "id": "kZttzuWZIVc",
     "title": "Buki | J-Trap",
     "genre": "J-Trap",
-    "plays": 220
+    "plays": 221
   },
   {
     "id": "VkDzuVuaG0s",
@@ -2061,7 +2055,7 @@
     "id": "y7L4_U78QbE",
     "title": "Ikigai | J-Trap",
     "genre": "J-Trap",
-    "plays": 745
+    "plays": 746
   },
   {
     "id": "UJNpIM6R12c",
@@ -2175,7 +2169,7 @@
     "id": "lc0Q3JVz7Js",
     "title": "Tasogare | J-Trap",
     "genre": "J-Trap",
-    "plays": 406
+    "plays": 407
   },
   {
     "id": "YkQA-ClrheU",
@@ -2199,7 +2193,7 @@
     "id": "VocfpCREkfk",
     "title": "Mononofu | J-Trap",
     "genre": "J-Trap",
-    "plays": 251
+    "plays": 252
   },
   {
     "id": "tIYLfrZU6VE",
@@ -2301,7 +2295,7 @@
     "id": "BT8TOWutgJE",
     "title": "Kaizen | J-Trap",
     "genre": "J-Trap",
-    "plays": 840
+    "plays": 841
   },
   {
     "id": "5dGJ1xJkB8Q",
@@ -2349,7 +2343,7 @@
     "id": "u8RiDdoZdhI",
     "title": "Undead Oni | J-Metal",
     "genre": "J-Metal",
-    "plays": 197
+    "plays": 198
   },
   {
     "id": "H_6jZR5t-6Q",
@@ -2517,7 +2511,7 @@
     "id": "G6WPomsHCbA",
     "title": "Soudou | J-Trap",
     "genre": "J-Trap",
-    "plays": 111
+    "plays": 112
   },
   {
     "id": "Vqtv1f81rUI",
@@ -2529,7 +2523,7 @@
     "id": "ysfxnk_vAis",
     "title": "Shinri-sen | J-Trap",
     "genre": "J-Trap",
-    "plays": 832
+    "plays": 833
   },
   {
     "id": "Q3R_8SMk_U8",
@@ -2613,7 +2607,7 @@
     "id": "UC9pF0QqGig",
     "title": "Enter | Djent",
     "genre": "Djent",
-    "plays": 156
+    "plays": 157
   },
   {
     "id": "PyzG7F558O0",
@@ -2877,7 +2871,7 @@
     "id": "6rfiqhinwxc",
     "title": "Unfinished Shigoto | J-Metal",
     "genre": "J-Metal",
-    "plays": 359
+    "plays": 360
   },
   {
     "id": "cRdT9Am_z_I",
@@ -3033,7 +3027,7 @@
     "id": "sOUR_WvmYRA",
     "title": "Guzen | J-Trap",
     "genre": "J-Trap",
-    "plays": 263
+    "plays": 264
   },
   {
     "id": "lNkUf31kg8U",
@@ -3411,7 +3405,7 @@
     "id": "gg1-Cem3uls",
     "title": "Cleasing Fire | Djent",
     "genre": "Djent",
-    "plays": 789
+    "plays": 790
   },
   {
     "id": "EgfZLxwojCE",
